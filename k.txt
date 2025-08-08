@@ -1,0 +1,6 @@
+Collecting https://github.com/JingyunLiang/SwinIR
+  Downloading https://github.com/JingyunLiang/SwinIR
+       - 368.6 kB 89.0 MB/s 0:00:00
+         ERROR: Cannot unpack file /tmp/pip-unpack-pst_b38y/SwinIR (downloaded from /tmp/pip-req-build-swx8pm4t, content-type: text/html; charset=utf-8); cannot detect archive format
+         ERROR: Cannot determine archive format of /tmp/pip-req-build-swx8pm4t
+         
